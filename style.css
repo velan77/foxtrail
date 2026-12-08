@@ -1120,14 +1120,6 @@ footer>a:last-child {
   }
 }
 
-@media(min-width:1500px) {
-  .main {
-    margin-left:auto;
-    margin-right:auto;
-    transform:translateX(114px)
-  }
-}
-
 @media(max-width:1150px) {
   .main {
     padding:0 35px
